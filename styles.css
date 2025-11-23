@@ -1,0 +1,57 @@
+body{
+    font-family: "Roboto",sans-serif;
+    font-weight: 300;
+}
+
+.section1{
+    background-color: #1f2937;
+}
+.navbar1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 35px 40px;
+    border: 3px solid rgb(255, 0, 0);
+}
+.navbar1 .logo{
+    margin-left: 50px;
+    font-size: 24px;
+    color: #f9faf8;
+}
+.navbar1 a{
+    font-size: 18px;
+    color: #f9faf8;
+    margin-right: 50px;
+    margin-left: 20px;
+    font-weight: 200;
+}
+
+.subsection1{
+    border: 3px solid rgb(255, 3, 3);
+    margin-inline:300px ;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.subsection1 .description1{
+    width: 500px;
+}
+
+.subsection1 .description1 .signup{
+    color: rgb(224, 229, 234);
+    font-weight: 700;
+    font-size: 16px;
+    background-color: #3882F6;
+    width: 120px;
+    height: 30px;
+    border-radius: 8px;
+    border: #3882F6;
+}
+
+.image img{
+    width: 700px;
+    height: 400px;
+}
+
+
