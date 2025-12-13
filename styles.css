@@ -2,9 +2,15 @@ body{
     font-family: "Roboto",sans-serif;
     font-weight: 300;
 }
+.logo{
+    font-weight: 600;
+}
+
 
 .section1{
     background-color: #1f2937;
+    width: 100%;
+    border: solid #cd9572 2px;
 }
 .navbar1{
     display: flex;
@@ -12,7 +18,7 @@ body{
     align-items: center;
     box-sizing: border-box;
     padding: 35px 40px;
-    border: 3px solid rgb(255, 0, 0);
+    
 }
 .navbar1 .logo{
     margin-left: 50px;
@@ -25,13 +31,15 @@ body{
     margin-right: 50px;
     margin-left: 20px;
     font-weight: 200;
+    text-decoration: none;
 }
 
 .subsection1{
-    border: 3px solid rgb(255, 3, 3);
-    margin-inline:300px ;
+
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
+    margin-bottom: 100px;
+    
     
 }
 .subsection1 .description1{
@@ -50,8 +58,114 @@ body{
 }
 
 .image img{
-    width: 700px;
+    width: 500px;
+    height: 300px;
+}
+.section2{
     height: 400px;
 }
 
+.description2{
+    display: flex;
+    justify-content: center;
+}
 
+.subsection2{
+    box-sizing: border-box;
+    display: flex;
+    height: 50%;
+    justify-content: center;
+    padding: 0 20% 0 20%;
+    
+}
+.mainbox{
+    box-sizing: border-box;
+    width: 120px;
+    height: 120px;
+    margin: 20px;
+    display: block;
+}
+.subsection2 .mainbox .box{
+    box-sizing: border-box;
+    border:solid #3882F6 3px;
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+}
+.subsection2 .mainbox p{
+    text-align: center;
+}
+
+.section3{
+    background-color: #e5e7eb;
+    height: 300px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+    
+    
+}
+
+.description3{
+    box-sizing: border-box;
+    width: 60%;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    text-align: start;
+    margin-bottom: -60px;
+
+}
+
+.description4{
+    
+    justify-self: end;
+    text-align: right;
+    margin-left: 350px;
+}
+
+.section4{
+    padding: 80px 0;
+}
+.subsection3{
+    margin: 15px 0 15px 0;
+    display: flex;
+    gap: 220px;
+    box-sizing: border-box;
+    border: solid #3882F6 2px;
+    padding: 40px 0px 40px 0px;
+    background-color: #3882F6;
+    border-radius: 8px;
+    justify-self: center;
+    justify-content: center;
+    width: 70%;
+}
+
+.description5{
+    margin-right: 0px;
+    margin-left: 0px;
+}
+
+.section4 .button{
+    margin-left: 0px;
+    margin-top: 6px;
+}
+
+.signup2{
+    background-color: #3882F6;
+    border:solid #f9faf8 2px;
+    color: #f9faf8;
+    border-radius: 5px;
+    padding: 5px 20px;
+    font-weight: 600;
+}
+
+.section5{
+    background-color: #1f2937;
+    display: flex;
+    justify-content: center;
+    color: #e5e7eb;
+    padding: 18px;
+}
